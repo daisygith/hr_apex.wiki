@@ -1,4 +1,4 @@
-## Oczekiwany widok 
+**Oczekiwany widok**
 
 Widok ten zawiera 2 karty, które mają podpięte linki :
 
@@ -96,7 +96,7 @@ Budowa podstawowego linku:
 
 > <img src="https://github.com/daisygith/hr_apex/blob/main/screen/screen_008.png" width="600"> 
 
-### W dalszej części przejdziemy do zakładki “Attributes” żeby sformatować wygląd Kart.
+**W dalszej części przejdziemy do zakładki “Attributes” żeby sformatować wygląd Kart.**
 
 APPEARANCE:
  - Layout → Grid 
