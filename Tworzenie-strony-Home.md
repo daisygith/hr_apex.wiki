@@ -120,7 +120,7 @@ Kolory te zostały pobrane z tabeli GLOBAL_TAB z kolumny COLOR.
 > <img src="https://github.com/daisygith/hr_apex/blob/main/screen/screen_012.png" width="720"> 
 
 > [!NOTE]
-Zapis [&COLOR!ATTR.](https://docs.oracle.com/en/database/oracle/apex/24.2/htmdb/about-using-substitution-strings.html?utm_source=chatgpt.com#GUID-88BD90DE-202E-480C-891E-543C2D9740D6) mówi nam “wstaw wartość COLOR, ale tak, aby była bezpieczna i poprawna jako CSS class (atrybut html).
+Zapis [&COLOR!ATTR.](https://docs.oracle.com/en/database/oracle/apex/24.2/htmdb/about-using-substitution-strings.html?utm_source=chatgpt.com#GUID-88BD90DE-202E-480C-891E-543C2D9740D6) mówi nam “wstaw wartość COLOR, ale tak, aby była bezpieczna i poprawna jako CSS class (atrybut HTML). <br>
 [ATTR ](https://docs.oracle.com/en/database/oracle/apex/24.2/htmdb/controlling-output-escaping-in-substitution-strings.html#GUID-CA3ABA44-D03D-4396-A527-B160F1FFE933)- ucieka od zarezerwowanych znaków w kontekście HTML.
 
 Poniżej został przedstawiony przykład z podglądu kodu z przeglądarki, widać że do atrybutu klasy został dodany “u-color-3” - [GLOBAL_TAB - kolumna COLOR], odpowiada to zakładce “Projects”.
