@@ -49,4 +49,4 @@ Następnie w Tabs dodajemy dwa subregiony Employees i Request.
 
 Aktualny widok strony Employee:
 
-> <img src="https://github.com/daisygith/hr_apex/blob/main/screen/screen_031.png" width="620">
+> <img src="https://github.com/daisygith/hr_apex/blob/main/screen/screen_031.png" width="820">
