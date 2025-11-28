@@ -32,8 +32,12 @@ Ostatnią tabelą jest POSITION [powiązanie z DEPARTMENTS] :
 
 Przykładowe dane z tabeli POSITION:
 
-2. Wyświetlenie listy pracowników
-3. dodanie wykresów na podstawie danych z tabeli
-4. filtrowanie tabeli
-5. dodanie przycisku "Add Employee" 
- - stworzenie modal dialog 
+> <img src="https://github.com/daisygith/hr_apex/blob/main/screen/screen_039.png" width="600">
+> <img src="https://github.com/daisygith/hr_apex/blob/main/screen/screen_040.png" width="600">
+
+
+## 2. Dodanie przycisku "Add Employee" [jako modal dialog]
+
+3. Wyświetlenie listy pracowników
+4. dodanie wykresów na podstawie danych z tabeli
+5. filtrowanie tabeli
