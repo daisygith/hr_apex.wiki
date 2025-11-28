@@ -36,7 +36,22 @@ Przykładowe dane z tabeli POSITION:
 > <img src="https://github.com/daisygith/hr_apex/blob/main/screen/screen_040.png" width="600">
 
 
-## 2. Dodanie przycisku "Add Employee" [jako modal dialog]
+## 2. Dodanie przycisku "Add Employee" [+ modal dialog]
+
+Przechodzimy do strony Employee, w <b>Tabs</b> na elemencie Employees klikamy prawym przyciskiem myszy, wybieramy <b>Create Button</b>
+> <img src="https://github.com/daisygith/hr_apex/blob/main/screen/screen_041.png" width="300">
+
+Po prawej stronie w zakładce <b>Button</b> w IDENTIFICATION zmieniamy Button Name na ADD_EMPLOYEE (po kliknięci Enter, Label powinno się samo zmienić).
+Następnie w LAYOUT w Slot zmieniamy na Next [przycisk ustawi się po prawej stronie regionu].
+* w zależności od wybranego rodzaju slotu przycisk będzie zmieniał swoje położenie (*więcej w <b>Dodatki</b>).
+
+> <img src="https://github.com/daisygith/hr_apex/blob/main/screen/screen_042.png" width="700">
+
+Wygląd strony po dodaniu przycisku
+
+> <img src="https://github.com/daisygith/hr_apex/blob/main/screen/screen_043.png" width="700">
+
+
 
 3. Wyświetlenie listy pracowników
 4. dodanie wykresów na podstawie danych z tabeli
