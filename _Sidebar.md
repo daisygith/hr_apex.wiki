@@ -8,3 +8,7 @@ Spis treści:
 1. [Stworzenie tabeli employees z powiązaniami](https://github.com/daisygith/hr_apex/wiki/Dodanie-element%C3%B3w-do-zak%C5%82adki-Employees#1-stworzenie-tabeli-employees-z-powi%C4%85zaniami)
 2. [Dodanie przycisku "Add Employee" [+ modal dialog]](https://github.com/daisygith/hr_apex/wiki/Dodanie-element%C3%B3w-do-zak%C5%82adki-Employees#2-dodanie-przycisku-add-employee-jako-modal-dialog)
 
+
+
+[* Dodatki]()
+
