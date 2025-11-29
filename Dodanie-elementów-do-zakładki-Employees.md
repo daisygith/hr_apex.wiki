@@ -36,7 +36,7 @@ Przykładowe dane z tabeli POSITION:
 > <img src="https://github.com/daisygith/hr_apex/blob/main/screen/screen_040.png" width="600">
 
 
-## 2. Dodanie przycisku "Add Employee" [+ modal dialog]
+## 2. Dodanie przycisku "Add Employee"
 
 Przechodzimy do strony Employee, w <b>Tabs</b> na elemencie Employees klikamy prawym przyciskiem myszy, wybieramy <b>Create Button</b>
 > <img src="https://github.com/daisygith/hr_apex/blob/main/screen/screen_041.png" width="300">
@@ -51,8 +51,32 @@ Wygląd strony po dodaniu przycisku
 
 > <img src="https://github.com/daisygith/hr_apex/blob/main/screen/screen_043.png" width="700">
 
+## 3. Utworzenie okna modal dialog Add Employee
 
+Przechodzimy do głównej strony projektu, klikamy **Create page**, wybieramy **Blank page**, przechodzimy dalej, w **Page Definition** w ustawieniu 
+**Page Mode** wybieramy **Modal Dialog** 
+(Modal dialog to strona w formie okna dialogowego, otwierana poprzez np. przycisk.)
+W tym projekcie modal dialog ADD_EMPLOYEE ma id: 101.
+> <img src="https://github.com/daisygith/hr_apex/blob/main/screen/screen_044.png" width="700">
 
-3. Wyświetlenie listy pracowników
-4. dodanie wykresów na podstawie danych z tabeli
-5. filtrowanie tabeli
+Przechodzimy do strony Employee, do przycisku **ADD_EMPLOYEE**,
+w sekcji _BEHAVIOR_, w Action mamy kilka opcji, dla przycisku wybieramy **Redirect to Page in a different Application**
+(ustawienie **Redirect to Page in a different Application**, mówi o tym że możemy zrobić przekierowanie do innej strony w danej aplikacji z dodatkowymi atrybutami resetowania paginacji, ustawienia wartości requestów itp.)
+> <img src="https://github.com/daisygith/hr_apex/blob/main/screen/screen_045.png" width="700">
+
+Po wybraniu tej wyżej opisanej opcji, pokaże nam się dodatkowe pole **Target** -> klikamy na _No link Defined_
+Pokaże nam się okno **Link Builder - Target**
+> <img src="https://github.com/daisygith/hr_apex/blob/main/screen/screen_046.png" width="700">
+
+Jedynie co aktualnie musimy zrobić to w sekcji Target w Page wyszukujemy strone ADD_EMPLOYEE o id: 101.
+> <img src="https://github.com/daisygith/hr_apex/blob/main/screen/screen_047.png" width="700">
+
+Zapisujemy dane ustawienia oraz stronę.
+W aplikacji na stronie Employee, po wybraniu przycisku **Add Employee** pokaże nam się puste okno.
+> <img src="https://github.com/daisygith/hr_apex/blob/main/screen/screen_048.png" width="700">
+
+## 4. Dodanie formularza do modal dialog ADD_EMPLOYEE
+
+6. Wyświetlenie listy pracowników
+7. dodanie wykresów na podstawie danych z tabeli
+8. filtrowanie tabeli
